@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+DEPLOYMENT.md
+DEMO-TALK.md
+__pycache__/
+*.pyc
+.venv/
+.azure/
+.azure

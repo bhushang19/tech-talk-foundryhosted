@@ -1,0 +1,4 @@
+azure-ai-agentserver-responses
+azure-identity
+openai-agents>=0.17.0
+python-dotenv
